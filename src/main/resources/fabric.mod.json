@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"frogify","version":"${version}","name":"FrogyFyy Giveaway Mod",
+"environment":"client","entrypoints":{"client":["frogyfyy.Frogify"]},
+"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
